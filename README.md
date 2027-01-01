@@ -31,6 +31,8 @@ Engineers who watch certificate transparency for new domains and certs.
 
 See [docs/installation.md](docs/installation.md) for software setup, platform prerequisites, and verification boundaries.
 
+See also [Stream filtering and backpressure](docs/stream-filtering-and-backpressure.md) for workflow, configuration, validation, and failure-mode guidance.
+
 ## Prerequisites
 
 None of the items below are required for the offline pattern; they apply to live-tool passes.
